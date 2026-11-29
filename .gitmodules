@@ -11,6 +11,12 @@
 [submodule "edgeicgrs"]
 	path = edgeicgrs
 	url = https://github.com/drieslab/edgeicgrs
+[submodule "lrmap"]
+	path = lrmap
+	url = https://github.com/drieslab/lrmap
+[submodule "lrmaprs"]
+	path = lrmaprs
+	url = https://github.com/drieslab/lrmaprs
 [submodule "smotif"]
 	path = smotif
 	url = https://github.com/drieslab/smotif
@@ -20,6 +26,9 @@
 [submodule "spatialDWLS"]
 	path = spatialDWLS
 	url = https://github.com/drieslab/spatialDWLS
+[submodule "spatialHMRF"]
+	path = spatialHMRF
+	url = https://github.com/drieslab/spatialHMRF
 [submodule "tilework"]
 	path = tilework
 	url = https://github.com/drieslab/tilework
